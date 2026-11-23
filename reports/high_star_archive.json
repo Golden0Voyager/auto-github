@@ -1,11 +1,4 @@
 {
-  "HKUDS/CLI-Anything": {
-    "first_seen": "2026-10-18",
-    "archived_at": "2026-10-23",
-    "cooldown_until": "2026-11-22",
-    "stars": 56355,
-    "occurrences": 3
-  },
   "microsoft/ai-agents-for-beginners": {
     "first_seen": "2026-10-17",
     "archived_at": "2026-10-24",
@@ -271,5 +264,12 @@
     "cooldown_until": "2026-12-22",
     "stars": 55213,
     "occurrences": 3
+  },
+  "HKUDS/CLI-Anything": {
+    "first_seen": "2026-10-18",
+    "archived_at": "2026-11-23",
+    "cooldown_until": "2027-01-07",
+    "stars": 63120,
+    "occurrences": 5
   }
 }
