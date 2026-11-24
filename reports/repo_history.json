@@ -1,43 +1,184 @@
 {
-  "vllm-project/vllm-metal": [
+  "mistralai/cookbook": [
+    "2026-10-12",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22"
+  ],
+  "mattpocock/skills": [
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-03",
+    "2026-11-04"
+  ],
+  "microsoft/onnxruntime": [
+    "2026-10-03",
+    "2026-10-06",
+    "2026-10-14"
+  ],
+  "paperclipai/paperclip": [
+    "2026-10-05",
+    "2026-10-09",
+    "2026-10-10"
+  ],
+  "pookjw/HermesEnabler": [
+    "2026-11-23"
+  ],
+  "microsoft/PowerToys": [
+    "2026-10-10",
+    "2026-10-19",
+    "2026-10-25"
+  ],
+  "modelcontextprotocol/java-sdk": [
+    "2026-10-09",
+    "2026-10-15",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-14"
+  ],
+  "vllm-project/vllm-ascend": [
+    "2026-10-04",
+    "2026-10-05",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-10",
+    "2026-10-11",
+    "2026-10-13",
+    "2026-10-15",
+    "2026-10-17",
+    "2026-10-18",
+    "2026-10-21"
+  ],
+  "supabase/supabase": [
+    "2026-10-23"
+  ],
+  "microsoft/WindowsDeveloperConfig": [
+    "2026-10-02",
+    "2026-10-03"
+  ],
+  "Tencent-Hunyuan/Hy-Memory": [
     "2026-11-11"
   ],
-  "openclaw/openclaw": [
-    "2026-10-01"
-  ],
-  "google-deepmind/mujoco_menagerie": [
+  "microsoft/mxc": [
     "2026-10-15"
+  ],
+  "tester-army/e2e": [
+    "2026-10-05"
+  ],
+  "unslothai/hyperlearn": [
+    "2026-10-06"
+  ],
+  "karpathy/autoresearch": [
+    "2026-10-11",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-11-12",
+    "2026-11-13"
+  ],
+  "openai/codex": [
+    "2026-10-05",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-11-08",
+    "2026-11-09"
+  ],
+  "deepseek-ai/deepseek-harness": [
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-09",
+    "2026-11-18"
+  ],
+  "google-deepmind/science-skills": [
+    "2026-10-10"
+  ],
+  "openai/openai-openapi": [
+    "2026-10-19",
+    "2026-11-03",
+    "2026-11-09",
+    "2026-11-12"
+  ],
+  "huggingface/blog": [
+    "2026-10-15"
+  ],
+  "nodejs/node": [
+    "2026-10-24",
+    "2026-11-13"
+  ],
+  "expo/skills": [
+    "2026-10-31"
+  ],
+  "MiniMax-AI/minimax-code": [
+    "2026-10-17",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-30",
+    "2026-11-05"
   ],
   "vercel-labs/agent-browser": [
     "2026-11-06",
     "2026-11-08",
     "2026-11-09"
   ],
-  "openai/openai-agents-python": [
-    "2026-11-07",
-    "2026-11-08",
-    "2026-11-09"
+  "aws/agent-toolkit-for-aws": [
+    "2026-10-25"
   ],
-  "lucidrains/vector-quantize-pytorch": [
-    "2026-10-13"
+  "pbakaus/impeccable": [
+    "2026-10-26",
+    "2026-10-28",
+    "2026-10-29"
   ],
-  "microsoft/AI-Engineering-Coach": [
-    "2026-11-03"
+  "microsoft/PyRIT": [
+    "2026-10-08"
   ],
-  "openai/openai-go": [
-    "2026-10-12"
-  ],
-  "anomalyco/opencode": [
-    "2026-10-19",
-    "2026-10-20",
+  "msitarzewski/agency-agents": [
+    "2026-10-07",
     "2026-10-21"
   ],
-  "openai/openai-agents-js": [
-    "2026-10-06"
+  "openai/whisper": [
+    "2026-06-27"
   ],
-  "deepseek-ai/DeepInfer": [
-    "2026-11-10",
-    "2026-11-23"
+  "google-deepmind/alphagenome": [
+    "2026-11-12"
+  ],
+  "affaan-m/ECC": [
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-03"
+  ],
+  "google-research/scenic": [
+    "2026-10-22"
+  ],
+  "microsoft/generative-ai-for-beginners": [
+    "2026-10-24",
+    "2026-11-19"
+  ],
+  "tradermonty/claude-trading-skills": [
+    "2026-11-14"
+  ],
+  "harry0703/MoneyPrinterTurbo": [
+    "2026-11-05"
+  ],
+  "NVIDIA/SkillEvaluator": [
+    "2026-11-19"
   ],
   "modelcontextprotocol/modelcontextprotocol": [
     "2026-10-04",
@@ -74,23 +215,197 @@
     "2026-11-22",
     "2026-11-23"
   ],
+  "THUDM/AgentBench": [
+    "2026-10-01"
+  ],
+  "microsoft/mcp": [
+    "2026-10-19"
+  ],
+  "morluto/rea": [
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-11-13",
+    "2026-11-14"
+  ],
+  "mistralai/mistral-inference": [
+    "2026-06-27"
+  ],
+  "Graphify-Labs/graphify": [
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27"
+  ],
+  "comfyanonymous/ComfyUI_examples": [
+    "2026-09-30"
+  ],
+  "Tencent-Hunyuan/Hunyuan3D-1": [
+    "2026-11-02"
+  ],
   "Comfy-Org/ComfyUI": [
     "2026-10-19",
     "2026-10-20",
     "2026-10-21"
   ],
+  "vercel/next.js": [
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02"
+  ],
+  "NationalSecurityAgency/ghidra": [
+    "2026-10-15",
+    "2026-10-17",
+    "2026-10-25"
+  ],
+  "danielmiessler/SecLists": [
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-17",
+    "2026-11-16",
+    "2026-11-17"
+  ],
+  "tiangolo/uwsgi-nginx-flask-docker": [
+    "2026-10-15"
+  ],
+  "microsoft/litebox": [
+    "2026-10-11"
+  ],
+  "obra/superpowers": [
+    "2026-10-02",
+    "2026-10-03",
+    "2026-10-15",
+    "2026-11-18"
+  ],
+  "Tencent-Hunyuan/HY-World-2.0": [
+    "2026-10-03"
+  ],
+  "huggingface/OpenEnv": [
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-19",
+    "2026-10-22"
+  ],
+  "microsoft/markitdown": [
+    "2026-10-02"
+  ],
+  "DietrichGebert/ponytail": [
+    "2026-10-04",
+    "2026-10-05",
+    "2026-10-06"
+  ],
+  "Leonxlnx/taste-skill": [
+    "2026-10-29",
+    "2026-10-30",
+    "2026-10-31"
+  ],
+  "modelcontextprotocol/typescript-sdk": [
+    "2026-09-30",
+    "2026-10-02",
+    "2026-10-08",
+    "2026-11-19"
+  ],
+  "Tencent-Hunyuan/HY-Motion-1.0": [
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17"
+  ],
+  "google-research/sima": [
+    "2026-06-27"
+  ],
+  "huggingface/huggingface_hub": [
+    "2026-10-02"
+  ],
+  "deepseek-ai/deepseek-recipe": [
+    "2026-10-24",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-03"
+  ],
+  "alibaba/open-code-review": [
+    "2026-11-14",
+    "2026-11-21",
+    "2026-11-22"
+  ],
+  "QwenLM/Qwen-MM-Plugins": [
+    "2026-10-01"
+  ],
   "google-deepmind/dm_control": [
     "2026-10-19"
   ],
-  "microsoft/apm": [
-    "2026-10-15"
+  "google-research/paper-orchestra": [
+    "2026-11-18"
   ],
-  "karpathy/autoresearch": [
+  "meta-llama/PurpleLlama": [
+    "2026-09-30"
+  ],
+  "danijar/dreamerv3": [
+    "2026-10-04"
+  ],
+  "ChromeDevTools/chrome-devtools-mcp": [
+    "2026-11-16",
+    "2026-11-19",
+    "2026-11-20"
+  ],
+  "openai/openai-agents-js": [
+    "2026-10-06"
+  ],
+  "lucidrains/x-transformers": [
+    "2026-10-05",
+    "2026-10-10",
     "2026-10-11",
-    "2026-10-12",
-    "2026-10-13",
+    "2026-10-14",
+    "2026-10-17",
+    "2026-10-20",
+    "2026-10-24",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-10",
+    "2026-11-11",
     "2026-11-12",
-    "2026-11-13"
+    "2026-11-13",
+    "2026-11-15",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-24"
+  ],
+  "JuliusBrussee/caveman": [
+    "2026-10-15",
+    "2026-11-15"
+  ],
+  "NousResearch/hermes-agent": [
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-04",
+    "2026-11-03",
+    "2026-11-04"
+  ],
+  "vectorize-io/hindsight": [
+    "2026-10-22",
+    "2026-10-24"
+  ],
+  "Kruk2/jasna": [
+    "2026-10-20"
+  ],
+  "karpathy/reader3": [
+    "2026-10-18"
+  ],
+  "meta/astryx": [
+    "2026-11-21",
+    "2026-11-23",
+    "2026-11-24"
+  ],
+  "deepseek-ai/DeepSeek-V3": [
+    "2026-06-27"
+  ],
+  "jonbarron/jonbarron.github.io": [
+    "2026-10-01"
   ],
   "modelcontextprotocol/rust-sdk": [
     "2026-10-02",
@@ -102,209 +417,48 @@
     "2026-10-19",
     "2026-10-23",
     "2026-11-04",
-    "2026-11-14"
-  ],
-  "deepseek-ai/chat-demo": [
-    "2026-11-16"
-  ],
-  "DietrichGebert/ponytail": [
-    "2026-10-04",
-    "2026-10-05",
-    "2026-10-06"
-  ],
-  "ChromeDevTools/chrome-devtools-mcp": [
-    "2026-11-16",
-    "2026-11-19",
-    "2026-11-20"
-  ],
-  "nodejs/node": [
-    "2026-10-24",
-    "2026-11-13"
-  ],
-  "anthropics/skills": [
-    "2026-11-04",
-    "2026-11-05",
-    "2026-11-06"
-  ],
-  "microsoft/onnxruntime": [
-    "2026-10-03",
-    "2026-10-06",
-    "2026-10-14"
-  ],
-  "Donchitos/Claude-Code-Game-Studios": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-07"
-  ],
-  "THUDM/AgentBench": [
-    "2026-10-01"
-  ],
-  "NationalSecurityAgency/ghidra": [
-    "2026-10-15",
-    "2026-10-17",
-    "2026-10-25"
-  ],
-  "strelov1/freehire": [
-    "2026-10-22"
-  ],
-  "microsoft/playwright": [
-    "2026-11-13",
     "2026-11-14",
-    "2026-11-15"
+    "2026-11-24"
   ],
-  "jonbarron/jonbarron.github.io": [
-    "2026-10-01"
-  ],
-  "deepseek-ai/FlashMLA": [
-    "2026-09-30",
-    "2026-10-01",
-    "2026-10-04",
-    "2026-11-03",
-    "2026-11-04"
-  ],
-  "Kruk2/jasna": [
-    "2026-10-20"
-  ],
-  "microsoft/vscode": [
-    "2026-10-27",
-    "2026-10-31",
-    "2026-11-03"
-  ],
-  "huggingface/notebooks": [
-    "2026-10-20"
-  ],
-  "microsoft/ai-agents-for-beginners": [
-    "2026-10-17",
-    "2026-10-18",
-    "2026-10-24"
-  ],
-  "JustVugg/colibri": [
-    "2026-11-03",
-    "2026-11-04"
-  ],
-  "headroomlabs-ai/headroom": [
-    "2026-10-22"
-  ],
-  "deepseek-ai/DeepSeek-R1": [
-    "2026-01-01",
-    "2026-01-02",
-    "2026-06-27"
-  ],
-  "anthropics/claude-code": [
-    "2026-06-27",
-    "2026-10-07",
-    "2026-10-08"
-  ],
-  "MiniMax-AI/minimax-code": [
-    "2026-10-17",
-    "2026-10-27",
-    "2026-10-28",
-    "2026-10-30",
-    "2026-11-05"
-  ],
-  "Leonxlnx/taste-skill": [
-    "2026-10-29",
-    "2026-10-30",
-    "2026-10-31"
-  ],
-  "Tencent-Hunyuan/HunyuanDiT": [
-    "2026-10-14"
-  ],
-  "cloudflare/security-audit-skill": [
-    "2026-10-30",
-    "2026-10-31",
-    "2026-11-02"
-  ],
-  "NVIDIA/OpenShell": [
-    "2026-10-01",
-    "2026-10-02",
-    "2026-10-03"
-  ],
-  "vllm-project/llm-compressor": [
-    "2026-10-01"
-  ],
-  "morluto/rea": [
-    "2026-10-12",
-    "2026-10-13",
-    "2026-10-14",
-    "2026-11-13",
-    "2026-11-14"
-  ],
-  "mattpocock/skills": [
-    "2026-10-01",
-    "2026-10-02",
-    "2026-10-03",
-    "2026-11-04"
-  ],
-  "microsoft/vscode-react-native": [
-    "2026-11-04"
-  ],
-  "deepseek-ai/DeepSeek-V3": [
-    "2026-06-27"
-  ],
-  "vercel/next.js": [
-    "2026-09-30",
-    "2026-10-01",
-    "2026-10-02"
-  ],
-  "openai/openai-openapi": [
-    "2026-10-19",
-    "2026-11-03",
-    "2026-11-09",
-    "2026-11-12"
-  ],
-  "obra/superpowers": [
-    "2026-10-02",
-    "2026-10-03",
-    "2026-10-15",
-    "2026-11-18"
-  ],
-  "QwenLM/Qwen-MM-Plugins": [
-    "2026-10-01"
-  ],
-  "microsoft/SEAL": [
-    "2026-10-10"
-  ],
-  "heygen-com/hyperframes": [
-    "2026-10-15",
-    "2026-10-17",
-    "2026-10-18",
-    "2026-11-17"
-  ],
-  "modelcontextprotocol/go-sdk": [
-    "2026-10-06",
-    "2026-10-09",
-    "2026-10-12",
-    "2026-10-13",
-    "2026-10-15",
-    "2026-10-17",
-    "2026-10-19",
-    "2026-11-02",
-    "2026-11-06"
-  ],
-  "meta/astryx": [
-    "2026-11-21",
+  "microsoft/mcp-for-beginners": [
+    "2026-10-25",
     "2026-11-23"
   ],
-  "Tencent-Hunyuan/HY-World-2.0": [
-    "2026-10-03"
-  ],
-  "google-research/sima": [
-    "2026-06-27"
+  "google-deepmind/mujoco_menagerie": [
+    "2026-10-15"
   ],
   "openai/openai-dotnet": [
     "2026-10-01",
     "2026-10-07",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-11-24"
   ],
-  "huggingface/huggingface.js": [
-    "2026-10-01",
+  "google-deepmind/optax": [
+    "2026-10-24"
+  ],
+  "strelov1/freehire": [
+    "2026-10-22"
+  ],
+  "microsoft/apm": [
+    "2026-10-15"
+  ],
+  "anomalyco/hex": [
+    "2026-11-04"
+  ],
+  "modelcontextprotocol/ext-apps": [
     "2026-10-23",
-    "2026-11-13",
-    "2026-11-14"
+    "2026-10-27"
   ],
-  "microsoft/azure-pipelines-tasks": [
-    "2026-10-08"
+  "MiniMax-AI/cli": [
+    "2026-10-17",
+    "2026-10-19",
+    "2026-10-21",
+    "2026-11-10"
+  ],
+  "deepseek-ai/DeepInfer": [
+    "2026-11-10",
+    "2026-11-23",
+    "2026-11-24"
   ],
   "modelcontextprotocol/csharp-sdk": [
     "2026-10-05",
@@ -327,147 +481,44 @@
     "2026-11-09",
     "2026-11-16"
   ],
-  "harry0703/MoneyPrinterTurbo": [
-    "2026-11-05"
-  ],
-  "modelcontextprotocol/python-sdk": [
+  "NVIDIA/OpenShell": [
     "2026-10-01",
-    "2026-10-03",
-    "2026-10-13",
-    "2026-11-17"
+    "2026-10-02",
+    "2026-10-03"
   ],
-  "openai/whisper": [
-    "2026-06-27"
+  "thedotmack/claude-mem": [
+    "2026-10-09",
+    "2026-10-11",
+    "2026-10-12",
+    "2026-11-11",
+    "2026-11-12"
   ],
-  "Graphify-Labs/graphify": [
+  "vllm-project/llm-compressor": [
+    "2026-10-01"
+  ],
+  "huggingface/huggingface.js": [
+    "2026-10-01",
     "2026-10-23",
-    "2026-10-26",
-    "2026-10-27"
+    "2026-11-13",
+    "2026-11-14"
   ],
-  "tester-army/e2e": [
-    "2026-10-05"
+  "mvanhorn/last30days-skill": [
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20"
   ],
-  "MoonshotAI/Kimi-K2.5": [
-    "2026-10-26",
-    "2026-10-27"
-  ],
-  "google-deepmind/science-skills": [
-    "2026-10-10"
-  ],
-  "JuliusBrussee/caveman": [
-    "2026-10-15",
-    "2026-11-15"
-  ],
-  "microsoft/PowerToys": [
-    "2026-10-10",
-    "2026-10-19",
-    "2026-10-25"
-  ],
-  "microsoft/litebox": [
-    "2026-10-11"
-  ],
-  "github/spec-kit": [
-    "2026-11-05"
-  ],
-  "comfyanonymous/ComfyUI_examples": [
-    "2026-09-30"
-  ],
-  "google-research/paper-orchestra": [
-    "2026-11-18"
-  ],
-  "msitarzewski/agency-agents": [
-    "2026-10-07",
-    "2026-10-21"
-  ],
-  "danielmiessler/SecLists": [
+  "unslothai/unsloth": [
     "2026-10-14",
     "2026-10-15",
     "2026-10-17",
     "2026-11-16",
     "2026-11-17"
   ],
-  "QwenLM/qwen-code": [
-    "2026-11-10",
-    "2026-11-11",
-    "2026-11-12"
+  "microsoft/react-native-macos": [
+    "2026-09-30"
   ],
-  "affaan-m/ECC": [
-    "2026-09-30",
-    "2026-10-01",
-    "2026-10-03"
-  ],
-  "addyosmani/agent-skills": [
-    "2026-10-08",
-    "2026-10-10",
-    "2026-11-11"
-  ],
-  "google-deepmind/alphagenome": [
-    "2026-11-12"
-  ],
-  "tiangolo/uwsgi-nginx-flask-docker": [
-    "2026-10-15"
-  ],
-  "karpathy/reader3": [
-    "2026-10-18"
-  ],
-  "microsoft/mxc": [
-    "2026-10-15"
-  ],
-  "microsoft/PyRIT": [
-    "2026-10-08"
-  ],
-  "modelcontextprotocol/ext-apps": [
-    "2026-10-23",
-    "2026-10-27"
-  ],
-  "ruvnet/ruflo": [
-    "2026-10-15",
-    "2026-10-19",
+  "huggingface/notebooks": [
     "2026-10-20"
-  ],
-  "Tencent-Hunyuan/HY-Motion-1.0": [
-    "2026-11-13",
-    "2026-11-14",
-    "2026-11-15",
-    "2026-11-16",
-    "2026-11-17"
-  ],
-  "supabase/supabase": [
-    "2026-10-23"
-  ],
-  "microsoft/AutoDev": [
-    "2026-06-27"
-  ],
-  "pbakaus/impeccable": [
-    "2026-10-26",
-    "2026-10-28",
-    "2026-10-29"
-  ],
-  "huggingface/huggingface_hub": [
-    "2026-10-02"
-  ],
-  "mistralai/cookbook": [
-    "2026-10-12",
-    "2026-10-29",
-    "2026-10-30",
-    "2026-11-02",
-    "2026-11-05",
-    "2026-11-06",
-    "2026-11-07",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-11-10",
-    "2026-11-11",
-    "2026-11-12",
-    "2026-11-13",
-    "2026-11-15",
-    "2026-11-16",
-    "2026-11-17",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
   ],
   "tiangolo/uvicorn-gunicorn-fastapi-docker": [
     "2026-10-01",
@@ -498,35 +549,165 @@
     "2026-11-20",
     "2026-11-21",
     "2026-11-22",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-24"
   ],
-  "google-research/scenic": [
-    "2026-10-22"
+  "microsoft/AI-Engineering-Coach": [
+    "2026-11-03"
   ],
-  "alibaba/open-code-review": [
-    "2026-11-14",
-    "2026-11-21",
-    "2026-11-22"
+  "anthropics/claude-code": [
+    "2026-06-27",
+    "2026-10-07",
+    "2026-10-08"
   ],
-  "thedotmack/claude-mem": [
-    "2026-10-09",
-    "2026-10-11",
-    "2026-10-12",
-    "2026-11-11",
-    "2026-11-12"
-  ],
-  "NousResearch/hermes-agent": [
+  "deepseek-ai/FlashMLA": [
     "2026-09-30",
     "2026-10-01",
     "2026-10-04",
     "2026-11-03",
     "2026-11-04"
   ],
-  "mistralai/mistral-inference": [
+  "patriciogonzalezvivo/lygia": [
+    "2026-10-01",
+    "2026-10-08",
+    "2026-10-10",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-19",
+    "2026-10-21",
+    "2026-10-25",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29"
+  ],
+  "microsoft/playwright": [
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15"
+  ],
+  "anthropics/skills": [
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06"
+  ],
+  "JustVugg/colibri": [
+    "2026-11-03",
+    "2026-11-04"
+  ],
+  "multica-ai/andrej-karpathy-skills": [
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-30"
+  ],
+  "headroomlabs-ai/headroom": [
+    "2026-10-22"
+  ],
+  "microsoft/foundry-local": [
+    "2026-10-31",
+    "2026-11-08"
+  ],
+  "microsoft/SEAL": [
+    "2026-10-10"
+  ],
+  "stablyai/orca": [
+    "2026-09-30",
+    "2026-10-17",
+    "2026-10-18"
+  ],
+  "google-deepmind/mujoco_playground": [
+    "2026-10-23",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22"
+  ],
+  "QwenLM/qwen-code": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12"
+  ],
+  "lightpanda-io/browser": [
+    "2026-11-02"
+  ],
+  "vllm-project/vllm": [
+    "2026-10-11",
+    "2026-10-13",
+    "2026-10-15",
+    "2026-11-15"
+  ],
+  "addyosmani/agent-skills": [
+    "2026-10-08",
+    "2026-10-10",
+    "2026-11-11"
+  ],
+  "K-Dense-AI/scientific-agent-skills": [
+    "2026-10-22",
+    "2026-10-23"
+  ],
+  "huggingface/transformers": [
+    "2026-10-04",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-11-06",
+    "2026-11-07"
+  ],
+  "lucidrains/vector-quantize-pytorch": [
+    "2026-10-13"
+  ],
+  "ag-ui-protocol/ag-ui": [
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17"
+  ],
+  "vllm-project/vllm-metal": [
+    "2026-11-11"
+  ],
+  "openai/openai-go": [
+    "2026-10-12"
+  ],
+  "microsoft/vscode": [
+    "2026-10-27",
+    "2026-10-31",
+    "2026-11-03"
+  ],
+  "microsoft/WindowsAppSDK": [
+    "2026-11-15"
+  ],
+  "deepseek-ai/chat-demo": [
+    "2026-11-16"
+  ],
+  "spotify/portal-ai-plugins": [
+    "2026-11-04"
+  ],
+  "HKUDS/CLI-Anything": [
+    "2026-10-18",
+    "2026-10-19",
+    "2026-10-23",
+    "2026-11-22",
+    "2026-11-23"
+  ],
+  "microsoft/vscode-react-native": [
+    "2026-11-04"
+  ],
+  "ggerganov/imtui": [
+    "2026-10-01"
+  ],
+  "makecindy/cindy": [
+    "2026-10-25"
+  ],
+  "microsoft/AutoDev": [
     "2026-06-27"
   ],
-  "microsoft/react-native-macos": [
-    "2026-09-30"
+  "openclaw/openclaw": [
+    "2026-10-01"
   ],
   "modelcontextprotocol/registry": [
     "2026-10-06",
@@ -549,36 +730,99 @@
     "2026-11-20",
     "2026-11-21",
     "2026-11-22",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-24"
   ],
-  "aws/agent-toolkit-for-aws": [
-    "2026-10-25"
+  "github/spec-kit": [
+    "2026-11-05"
+  ],
+  "Donchitos/Claude-Code-Game-Studios": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-07"
+  ],
+  "modelcontextprotocol/go-sdk": [
+    "2026-10-06",
+    "2026-10-09",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-15",
+    "2026-10-17",
+    "2026-10-19",
+    "2026-11-02",
+    "2026-11-06"
+  ],
+  "openai/openai-agents-python": [
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09"
+  ],
+  "sgl-project/sglang-omni": [
+    "2026-10-21"
+  ],
+  "lucidrains/MLA-pytorch": [
+    "2026-06-27"
+  ],
+  "MoonshotAI/Kimi-K2.5": [
+    "2026-10-26",
+    "2026-10-27"
+  ],
+  "microsoft/azure-pipelines-tasks": [
+    "2026-10-08"
+  ],
+  "garrytan/gbrain": [
+    "2026-11-10"
+  ],
+  "QwenLM/Qwen-Image-2.1": [
+    "2026-11-05"
+  ],
+  "deepseek-ai/DeepSeek-R1": [
+    "2026-01-01",
+    "2026-01-02",
+    "2026-06-27"
+  ],
+  "cloudflare/security-audit-skill": [
+    "2026-10-30",
+    "2026-10-31",
+    "2026-11-02"
+  ],
+  "meta-llama/llama3": [
+    "2026-06-27"
+  ],
+  "firecrawl/firecrawl": [
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22"
+  ],
+  "heygen-com/hyperframes": [
+    "2026-10-15",
+    "2026-10-17",
+    "2026-10-18",
+    "2026-11-17"
+  ],
+  "ruvnet/ruflo": [
+    "2026-10-15",
+    "2026-10-19",
+    "2026-10-20"
   ],
   "TauricResearch/TradingAgents": [
     "2026-10-26",
     "2026-10-28",
     "2026-10-29"
   ],
-  "microsoft/WindowsAppSDK": [
-    "2026-11-15"
+  "Tencent-Hunyuan/HunyuanDiT": [
+    "2026-10-14"
   ],
-  "K-Dense-AI/scientific-agent-skills": [
-    "2026-10-22",
-    "2026-10-23"
+  "microsoft/ai-agents-for-beginners": [
+    "2026-10-17",
+    "2026-10-18",
+    "2026-10-24"
   ],
-  "ag-ui-protocol/ag-ui": [
-    "2026-11-15",
-    "2026-11-16",
+  "modelcontextprotocol/python-sdk": [
+    "2026-10-01",
+    "2026-10-03",
+    "2026-10-13",
     "2026-11-17"
-  ],
-  "unslothai/hyperlearn": [
-    "2026-10-06"
-  ],
-  "NVIDIA/SkillEvaluator": [
-    "2026-11-19"
-  ],
-  "lightpanda-io/browser": [
-    "2026-11-02"
   ],
   "modelcontextprotocol/servers": [
     "2026-10-01",
@@ -586,252 +830,19 @@
     "2026-10-05",
     "2026-11-05"
   ],
-  "microsoft/WindowsDeveloperConfig": [
-    "2026-10-02",
-    "2026-10-03"
-  ],
-  "paperclipai/paperclip": [
-    "2026-10-05",
-    "2026-10-09",
-    "2026-10-10"
-  ],
-  "microsoft/generative-ai-for-beginners": [
-    "2026-10-24",
-    "2026-11-19"
-  ],
-  "stablyai/orca": [
-    "2026-09-30",
-    "2026-10-17",
-    "2026-10-18"
-  ],
-  "huggingface/OpenEnv": [
-    "2026-10-06",
-    "2026-10-07",
-    "2026-10-14",
-    "2026-10-15",
+  "anomalyco/opencode": [
     "2026-10-19",
-    "2026-10-22"
-  ],
-  "lucidrains/MLA-pytorch": [
-    "2026-06-27"
-  ],
-  "expo/skills": [
-    "2026-10-31"
-  ],
-  "vectorize-io/hindsight": [
-    "2026-10-22",
-    "2026-10-24"
-  ],
-  "huggingface/blog": [
-    "2026-10-15"
-  ],
-  "garrytan/gbrain": [
-    "2026-11-10"
-  ],
-  "anomalyco/hex": [
-    "2026-11-04"
-  ],
-  "unslothai/unsloth": [
-    "2026-10-14",
-    "2026-10-15",
-    "2026-10-17",
-    "2026-11-16",
-    "2026-11-17"
-  ],
-  "meta-llama/llama3": [
-    "2026-06-27"
-  ],
-  "makecindy/cindy": [
-    "2026-10-25"
-  ],
-  "tradermonty/claude-trading-skills": [
-    "2026-11-14"
-  ],
-  "microsoft/mcp": [
-    "2026-10-19"
-  ],
-  "ggerganov/imtui": [
-    "2026-10-01"
-  ],
-  "QwenLM/Qwen-Image-2.1": [
-    "2026-11-05"
-  ],
-  "danijar/dreamerv3": [
-    "2026-10-04"
-  ],
-  "meta-llama/PurpleLlama": [
-    "2026-09-30"
-  ],
-  "deepseek-ai/deepseek-recipe": [
-    "2026-10-24",
-    "2026-10-26",
-    "2026-11-02",
-    "2026-11-03"
-  ],
-  "sgl-project/sglang-omni": [
-    "2026-10-21"
-  ],
-  "google-deepmind/mujoco_playground": [
-    "2026-10-23",
-    "2026-10-28",
-    "2026-10-29",
-    "2026-11-06",
-    "2026-11-07",
-    "2026-11-09",
-    "2026-11-10",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
-  ],
-  "google-deepmind/optax": [
-    "2026-10-24"
-  ],
-  "vllm-project/vllm": [
-    "2026-10-11",
-    "2026-10-13",
-    "2026-10-15",
-    "2026-11-15"
-  ],
-  "modelcontextprotocol/typescript-sdk": [
-    "2026-09-30",
-    "2026-10-02",
-    "2026-10-08",
-    "2026-11-19"
-  ],
-  "spotify/portal-ai-plugins": [
-    "2026-11-04"
-  ],
-  "microsoft/mcp-for-beginners": [
-    "2026-10-25",
-    "2026-11-23"
-  ],
-  "lucidrains/x-transformers": [
-    "2026-10-05",
-    "2026-10-10",
-    "2026-10-11",
-    "2026-10-14",
-    "2026-10-17",
     "2026-10-20",
-    "2026-10-24",
-    "2026-11-07",
-    "2026-11-08",
-    "2026-11-10",
-    "2026-11-11",
-    "2026-11-12",
-    "2026-11-13",
-    "2026-11-15",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
-  ],
-  "modelcontextprotocol/java-sdk": [
-    "2026-10-09",
-    "2026-10-15",
-    "2026-11-02",
-    "2026-11-09",
-    "2026-11-10",
-    "2026-11-14"
-  ],
-  "multica-ai/andrej-karpathy-skills": [
-    "2026-10-27",
-    "2026-10-28",
-    "2026-10-30"
-  ],
-  "openai/codex": [
-    "2026-10-05",
-    "2026-10-08",
-    "2026-10-09",
-    "2026-11-08",
-    "2026-11-09"
-  ],
-  "HKUDS/CLI-Anything": [
-    "2026-10-18",
-    "2026-10-19",
-    "2026-10-23",
-    "2026-11-22",
-    "2026-11-23"
-  ],
-  "patriciogonzalezvivo/lygia": [
-    "2026-10-01",
-    "2026-10-08",
-    "2026-10-10",
-    "2026-10-12",
-    "2026-10-13",
-    "2026-10-19",
-    "2026-10-21",
-    "2026-10-25",
-    "2026-10-26",
-    "2026-10-27",
-    "2026-10-28",
-    "2026-10-29"
-  ],
-  "vllm-project/vllm-ascend": [
-    "2026-10-04",
-    "2026-10-05",
-    "2026-10-07",
-    "2026-10-08",
-    "2026-10-09",
-    "2026-10-10",
-    "2026-10-11",
-    "2026-10-13",
-    "2026-10-15",
-    "2026-10-17",
-    "2026-10-18",
     "2026-10-21"
   ],
-  "MiniMax-AI/cli": [
-    "2026-10-17",
-    "2026-10-19",
-    "2026-10-21",
-    "2026-11-10"
-  ],
-  "Tencent-Hunyuan/Hy-Memory": [
-    "2026-11-11"
-  ],
-  "mvanhorn/last30days-skill": [
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20"
-  ],
-  "microsoft/markitdown": [
-    "2026-10-02"
-  ],
-  "firecrawl/firecrawl": [
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
-  ],
-  "deepseek-ai/deepseek-harness": [
-    "2026-10-05",
-    "2026-10-06",
-    "2026-10-09",
-    "2026-11-18"
-  ],
-  "microsoft/foundry-local": [
-    "2026-10-31",
-    "2026-11-08"
+  "google-research/tabfm": [
+    "2026-11-23",
+    "2026-11-24"
   ],
   "google-gemini/gemini-cli": [
     "2026-10-25"
   ],
-  "Tencent-Hunyuan/Hunyuan3D-1": [
-    "2026-11-02"
-  ],
-  "huggingface/transformers": [
-    "2026-10-04",
-    "2026-10-06",
-    "2026-10-07",
-    "2026-11-06",
-    "2026-11-07"
-  ],
-  "google-research/tabfm": [
-    "2026-11-23"
-  ],
-  "pookjw/HermesEnabler": [
-    "2026-11-23"
+  "yetone/magpie": [
+    "2026-11-24"
   ]
 }

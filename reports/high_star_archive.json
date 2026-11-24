@@ -1,11 +1,4 @@
 {
-  "microsoft/ai-agents-for-beginners": {
-    "first_seen": "2026-10-17",
-    "archived_at": "2026-10-24",
-    "cooldown_until": "2026-11-23",
-    "stars": 77773,
-    "occurrences": 3
-  },
   "microsoft/PowerToys": {
     "first_seen": "2026-10-10",
     "archived_at": "2026-10-25",
@@ -271,5 +264,19 @@
     "cooldown_until": "2027-01-07",
     "stars": 63120,
     "occurrences": 5
+  },
+  "meta/astryx": {
+    "first_seen": "2026-11-21",
+    "archived_at": "2026-11-24",
+    "cooldown_until": "2026-12-24",
+    "stars": 32734,
+    "occurrences": 3
+  },
+  "deepseek-ai/DeepInfer": {
+    "first_seen": "2026-11-10",
+    "archived_at": "2026-11-24",
+    "cooldown_until": "2026-12-24",
+    "stars": 26353,
+    "occurrences": 3
   }
 }
