@@ -264,5 +264,12 @@
     "cooldown_until": "2026-12-24",
     "stars": 26353,
     "occurrences": 3
+  },
+  "microsoft/generative-ai-for-beginners": {
+    "first_seen": "2026-10-24",
+    "archived_at": "2026-11-26",
+    "cooldown_until": "2026-12-26",
+    "stars": 124283,
+    "occurrences": 3
   }
 }
