@@ -1,11 +1,4 @@
 {
-  "Graphify-Labs/graphify": {
-    "first_seen": "2026-10-23",
-    "archived_at": "2026-10-27",
-    "cooldown_until": "2026-11-26",
-    "stars": 136381,
-    "occurrences": 3
-  },
   "TauricResearch/TradingAgents": {
     "first_seen": "2026-10-26",
     "archived_at": "2026-10-29",
@@ -270,6 +263,13 @@
     "archived_at": "2026-11-26",
     "cooldown_until": "2026-12-26",
     "stars": 124283,
+    "occurrences": 3
+  },
+  "danielmiessler/LifeOS": {
+    "first_seen": "2026-11-25",
+    "archived_at": "2026-11-27",
+    "cooldown_until": "2026-12-27",
+    "stars": 20024,
     "occurrences": 3
   }
 }
