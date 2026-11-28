@@ -271,5 +271,19 @@
     "cooldown_until": "2026-12-27",
     "stars": 20024,
     "occurrences": 3
+  },
+  "meta-llama/llama-cookbook": {
+    "first_seen": "2026-11-25",
+    "archived_at": "2026-11-28",
+    "cooldown_until": "2026-12-28",
+    "stars": 18600,
+    "occurrences": 3
+  },
+  "microsoft/PowerToys": {
+    "first_seen": "2026-10-10",
+    "archived_at": "2026-11-28",
+    "cooldown_until": "2027-01-12",
+    "stars": 141498,
+    "occurrences": 4
   }
 }
