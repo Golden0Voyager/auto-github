@@ -1,18 +1,4 @@
 {
-  "TauricResearch/TradingAgents": {
-    "first_seen": "2026-10-26",
-    "archived_at": "2026-10-29",
-    "cooldown_until": "2026-11-28",
-    "stars": 118037,
-    "occurrences": 3
-  },
-  "pbakaus/impeccable": {
-    "first_seen": "2026-10-26",
-    "archived_at": "2026-10-29",
-    "cooldown_until": "2026-11-28",
-    "stars": 93613,
-    "occurrences": 3
-  },
   "multica-ai/andrej-karpathy-skills": {
     "first_seen": "2026-10-27",
     "archived_at": "2026-10-30",
@@ -285,5 +271,12 @@
     "cooldown_until": "2027-01-12",
     "stars": 141498,
     "occurrences": 4
+  },
+  "backnotprop/plannotator": {
+    "first_seen": "2026-11-25",
+    "archived_at": "2026-11-29",
+    "cooldown_until": "2026-12-29",
+    "stars": 15613,
+    "occurrences": 3
   }
 }
