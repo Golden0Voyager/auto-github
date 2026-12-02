@@ -1,11 +1,4 @@
 {
-  "Leonxlnx/taste-skill": {
-    "first_seen": "2026-10-29",
-    "archived_at": "2026-10-31",
-    "cooldown_until": "2026-11-30",
-    "stars": 106512,
-    "occurrences": 3
-  },
   "cloudflare/security-audit-skill": {
     "first_seen": "2026-10-30",
     "archived_at": "2026-11-02",
