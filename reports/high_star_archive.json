@@ -1,18 +1,4 @@
 {
-  "cloudflare/security-audit-skill": {
-    "first_seen": "2026-10-30",
-    "archived_at": "2026-11-02",
-    "cooldown_until": "2026-12-02",
-    "stars": 56709,
-    "occurrences": 3
-  },
-  "microsoft/vscode": {
-    "first_seen": "2026-10-27",
-    "archived_at": "2026-11-03",
-    "cooldown_until": "2026-12-03",
-    "stars": 194526,
-    "occurrences": 3
-  },
   "deepseek-ai/FlashMLA": {
     "first_seen": "2026-09-30",
     "archived_at": "2026-11-04",
@@ -264,5 +250,19 @@
     "cooldown_until": "2026-12-29",
     "stars": 15613,
     "occurrences": 3
+  },
+  "cloudflare/security-audit-skill": {
+    "first_seen": "2026-10-30",
+    "archived_at": "2026-12-04",
+    "cooldown_until": "2027-01-18",
+    "stars": 82077,
+    "occurrences": 5
+  },
+  "microsoft/vscode": {
+    "first_seen": "2026-10-27",
+    "archived_at": "2026-12-04",
+    "cooldown_until": "2027-01-18",
+    "stars": 195730,
+    "occurrences": 4
   }
 }
