@@ -264,5 +264,19 @@
     "cooldown_until": "2027-01-18",
     "stars": 195730,
     "occurrences": 4
+  },
+  "stablyai/orca": {
+    "first_seen": "2026-09-30",
+    "archived_at": "2026-12-05",
+    "cooldown_until": "2027-01-19",
+    "stars": 157226,
+    "occurrences": 4
+  },
+  "microsoft/ai-agents-for-beginners": {
+    "first_seen": "2026-10-17",
+    "archived_at": "2026-12-05",
+    "cooldown_until": "2027-01-19",
+    "stars": 81810,
+    "occurrences": 4
   }
 }
