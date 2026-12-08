@@ -34,13 +34,6 @@
     "stars": 168615,
     "occurrences": 5
   },
-  "Donchitos/Claude-Code-Game-Studios": {
-    "first_seen": "2026-11-02",
-    "archived_at": "2026-11-07",
-    "cooldown_until": "2026-12-07",
-    "stars": 36233,
-    "occurrences": 3
-  },
   "openai/codex": {
     "first_seen": "2026-10-05",
     "archived_at": "2026-11-09",
@@ -278,5 +271,26 @@
     "cooldown_until": "2027-01-21",
     "stars": 205326,
     "occurrences": 5
+  },
+  "nodejs/node": {
+    "first_seen": "2026-10-24",
+    "archived_at": "2026-12-08",
+    "cooldown_until": "2027-01-07",
+    "stars": 123676,
+    "occurrences": 3
+  },
+  "ruvnet/ruflo": {
+    "first_seen": "2026-10-15",
+    "archived_at": "2026-12-08",
+    "cooldown_until": "2027-01-22",
+    "stars": 83194,
+    "occurrences": 4
+  },
+  "pingdotgg/t3code": {
+    "first_seen": "2026-12-05",
+    "archived_at": "2026-12-08",
+    "cooldown_until": "2027-01-07",
+    "stars": 93038,
+    "occurrences": 3
   }
 }
