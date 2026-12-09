@@ -292,5 +292,12 @@
     "cooldown_until": "2027-01-07",
     "stars": 93038,
     "occurrences": 3
+  },
+  "VoltAgent/awesome-design-md": {
+    "first_seen": "2026-12-05",
+    "archived_at": "2026-12-09",
+    "cooldown_until": "2027-01-08",
+    "stars": 137942,
+    "occurrences": 3
   }
 }
