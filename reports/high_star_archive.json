@@ -41,20 +41,6 @@
     "stars": 134084,
     "occurrences": 5
   },
-  "vercel-labs/agent-browser": {
-    "first_seen": "2026-11-06",
-    "archived_at": "2026-11-09",
-    "cooldown_until": "2026-12-09",
-    "stars": 47993,
-    "occurrences": 3
-  },
-  "openai/openai-agents-python": {
-    "first_seen": "2026-11-07",
-    "archived_at": "2026-11-09",
-    "cooldown_until": "2026-12-09",
-    "stars": 30568,
-    "occurrences": 3
-  },
   "addyosmani/agent-skills": {
     "first_seen": "2026-10-08",
     "archived_at": "2026-11-11",
@@ -298,6 +284,13 @@
     "archived_at": "2026-12-09",
     "cooldown_until": "2027-01-08",
     "stars": 137942,
+    "occurrences": 3
+  },
+  "bitcoin/bitcoin": {
+    "first_seen": "2026-12-06",
+    "archived_at": "2026-12-10",
+    "cooldown_until": "2027-01-09",
+    "stars": 92305,
     "occurrences": 3
   }
 }
