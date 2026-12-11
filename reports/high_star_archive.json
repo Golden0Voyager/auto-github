@@ -292,5 +292,19 @@
     "cooldown_until": "2027-01-09",
     "stars": 92305,
     "occurrences": 3
+  },
+  "DietrichGebert/ponytail": {
+    "first_seen": "2026-10-04",
+    "archived_at": "2026-12-11",
+    "cooldown_until": "2027-01-25",
+    "stars": 209110,
+    "occurrences": 4
+  },
+  "hindsightai/hindsight": {
+    "first_seen": "2026-12-09",
+    "archived_at": "2026-12-11",
+    "cooldown_until": "2027-01-10",
+    "stars": 70630,
+    "occurrences": 3
   }
 }
