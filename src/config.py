@@ -88,32 +88,36 @@ class AIConfig(BaseModel):
             # 限免额度按低频小请求设计（实测 first-attempt 0/3）。
             ModelLeg(model="agnes-3.0-flash", provider="agnes"),
             ModelLeg(model="nvidia/nemotron-3.5-super-vl:free", provider="openrouter"),
-            ModelLeg(model="glm-5.2", provider="sensenova"),
+            ModelLeg(model="glm-5.3", provider="sensenova"),
             ModelLeg(model="sensenova-6.8-flash-lite", provider="sensenova"),
         ]),
         "writer": RoleConfig(chain=[
             ModelLeg(model="agnes-3.0-flash", provider="agnes"),
             ModelLeg(model="nvidia/nemotron-3-ultra-550b-a55b:free", provider="openrouter"),
-            ModelLeg(model="inclusionai/ling-3.1-flash", provider="zenmux"),
+            ModelLeg(model="meta/muse-ember-1.1", provider="zenmux"),
+            ModelLeg(model="dots-studio/dots3-note-prev", provider="zenmux"),
             ModelLeg(model="sensenova-6.8-flash-lite", provider="sensenova"),
         ]),
         "translator_a": RoleConfig(chain=[
             ModelLeg(model="tencent/Hunyuan-MT-7B", provider="siliconflow"),
             ModelLeg(model="nvidia/nemotron-3.5-super-vl:free", provider="openrouter"),
-            ModelLeg(model="inclusionai/ling-3.1-flash", provider="zenmux"),
+            ModelLeg(model="meta/muse-ember-1.1", provider="zenmux"),
+            ModelLeg(model="dots-studio/dots3-note-prev", provider="zenmux"),
             ModelLeg(model="sensenova-6.8-flash-lite", provider="sensenova"),
         ]),
         "translator_b": RoleConfig(chain=[
             ModelLeg(model="agnes-2.5-flash", provider="agnes"),
             ModelLeg(model="nvidia/nemotron-3-ultra-550b-a55b:free", provider="openrouter"),
-            ModelLeg(model="inclusionai/ling-3.1-flash", provider="zenmux"),
+            ModelLeg(model="meta/muse-ember-1.1", provider="zenmux"),
+            ModelLeg(model="dots-studio/dots3-note-prev", provider="zenmux"),
             ModelLeg(model="sensenova-6.8-flash-lite", provider="sensenova"),
         ]),
         "reviewer": RoleConfig(chain=[
             # Jev（TypeSafe）是链前的前置判断通道，不在这条链里（见 ai.jev）。
             ModelLeg(model="agnes-3.0-flash", provider="agnes"),
-            ModelLeg(model="glm-5.2", provider="sensenova"),
-            ModelLeg(model="inclusionai/ling-3.1-flash", provider="zenmux"),
+            ModelLeg(model="glm-5.3", provider="sensenova"),
+            ModelLeg(model="meta/muse-ember-1.1", provider="zenmux"),
+            ModelLeg(model="dots-studio/dots3-note-prev", provider="zenmux"),
         ]),
     })
     # writer 的 A/B：'a' 就是上面 roles.writer 本身（不重复定义）,
@@ -126,7 +130,8 @@ class AIConfig(BaseModel):
             ModelLeg(model="agnes-2.5-flash", provider="agnes"),
             ModelLeg(model="agnes-3.0-flash", provider="agnes"),
             ModelLeg(model="nvidia/nemotron-3-ultra-550b-a55b:free", provider="openrouter"),
-            ModelLeg(model="inclusionai/ling-3.1-flash", provider="zenmux"),
+            ModelLeg(model="meta/muse-ember-1.1", provider="zenmux"),
+            ModelLeg(model="dots-studio/dots3-note-prev", provider="zenmux"),
             ModelLeg(model="sensenova-6.8-flash-lite", provider="sensenova"),
         ]),
     })
