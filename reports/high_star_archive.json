@@ -41,13 +41,6 @@
     "stars": 134084,
     "occurrences": 5
   },
-  "addyosmani/agent-skills": {
-    "first_seen": "2026-10-08",
-    "archived_at": "2026-11-11",
-    "cooldown_until": "2026-12-11",
-    "stars": 115438,
-    "occurrences": 3
-  },
   "thedotmack/claude-mem": {
     "first_seen": "2026-10-09",
     "archived_at": "2026-11-12",
@@ -305,6 +298,20 @@
     "archived_at": "2026-12-11",
     "cooldown_until": "2027-01-10",
     "stars": 70630,
+    "occurrences": 3
+  },
+  "koala73/worldmonitor": {
+    "first_seen": "2026-12-10",
+    "archived_at": "2026-12-12",
+    "cooldown_until": "2027-01-11",
+    "stars": 93047,
+    "occurrences": 3
+  },
+  "Niko1221/Strata": {
+    "first_seen": "2026-12-09",
+    "archived_at": "2026-12-12",
+    "cooldown_until": "2027-01-11",
+    "stars": 60839,
     "occurrences": 3
   }
 }
