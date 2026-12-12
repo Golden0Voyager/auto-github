@@ -30,8 +30,9 @@ from src.config import (
 # 模型名常量：链的断言引用它们，换型号时一处生效。
 AGNES_30 = "agnes-3.0-flash"
 AGNES_25 = "agnes-2.5-flash"
-GLM_52 = "glm-5.2"
-LING_31 = "inclusionai/ling-3.1-flash"
+GLM_53 = "glm-5.3"
+MUSE_EMBER = "meta/muse-ember-1.1"
+DOTS3 = "dots-studio/dots3-note-prev"
 SN_LITE = "sensenova-6.8-flash-lite"
 ULTRA = "nvidia/nemotron-3-ultra-550b-a55b:free"
 SUPER_VL = "nvidia/nemotron-3.5-super-vl:free"
@@ -61,10 +62,10 @@ class TestAppConfigDefaults:
         assert cfg.ai.rate_limit_delay == 4.0
         # 每个 role 都是一条有序链（spec「最终降级链」）；model/provider 只是 L1 的视图。
         assert [leg.model for leg in cfg.ai.roles["classifier"].chain] == [
-            AGNES_30, SUPER_VL, GLM_52, SN_LITE,
+            AGNES_30, SUPER_VL, GLM_53, SN_LITE,
         ]
         assert [leg.model for leg in cfg.ai.roles["writer"].chain] == [
-            AGNES_30, ULTRA, LING_31, SN_LITE,
+            AGNES_30, ULTRA, MUSE_EMBER, DOTS3, SN_LITE,
         ]
         assert cfg.ai.roles["writer"].model == AGNES_30
         assert cfg.ai.roles["writer"].provider == "agnes"
