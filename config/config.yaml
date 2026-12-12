@@ -64,7 +64,7 @@ ai:
       chain:
         - { model: agnes-3.0-flash, provider: agnes }
         - { model: nvidia/nemotron-3.5-super-vl:free, provider: openrouter }
-        - { model: glm-5.2, provider: sensenova }
+        - { model: glm-5.3, provider: sensenova }
         - { model: sensenova-6.8-flash-lite, provider: sensenova }
     writer:
       # A 案（现役），B 案见下方 writer_variants.b。链是有序的：逐腿尝试，
@@ -72,7 +72,8 @@ ai:
       chain:
         - { model: agnes-3.0-flash, provider: agnes }
         - { model: nvidia/nemotron-3-ultra-550b-a55b:free, provider: openrouter }
-        - { model: inclusionai/ling-3.1-flash, provider: zenmux }
+        - { model: meta/muse-ember-1.1, provider: zenmux }
+        - { model: dots-studio/dots3-note-prev, provider: zenmux }
         - { model: sensenova-6.8-flash-lite, provider: sensenova }
     translator_a:
       # A 通道。两条通道的 L1 必须既不同模型也不同 provider，否则 A/B 变同源、
@@ -80,23 +81,26 @@ ai:
       chain:
         - { model: tencent/Hunyuan-MT-7B, provider: siliconflow }
         - { model: nvidia/nemotron-3.5-super-vl:free, provider: openrouter }
-        - { model: inclusionai/ling-3.1-flash, provider: zenmux }
+        - { model: meta/muse-ember-1.1, provider: zenmux }
+        - { model: dots-studio/dots3-note-prev, provider: zenmux }
         - { model: sensenova-6.8-flash-lite, provider: sensenova }
     translator_b:
       # B 通道，故意与 translator_a 跨 provider 跨家族，比稿才有区分度。
       chain:
         - { model: agnes-2.5-flash, provider: agnes }
         - { model: nvidia/nemotron-3-ultra-550b-a55b:free, provider: openrouter }
-        - { model: inclusionai/ling-3.1-flash, provider: zenmux }
+        - { model: meta/muse-ember-1.1, provider: zenmux }
+        - { model: dots-studio/dots3-note-prev, provider: zenmux }
         - { model: sensenova-6.8-flash-lite, provider: sensenova }
     reviewer:
-      # Jev（TypeSafe）是链前的前置判断通道（见下方 ai.jev），这三条是它拿不准时的字母裁判。
+      # Jev（TypeSafe）是链前的前置判断通道（见下方 ai.jev），这条链是它拿不准时的字母裁判。
       # 任一翻译通道的 L1 都被排除：裁判不能评自己的译文 —— 实测 Hunyuan-MT-7B 在
       # "A 漏 / B 好"的对照里仍选 A（A 偏见），而它本身就是 translator_a 的首腿。
       chain:
         - { model: agnes-3.0-flash, provider: agnes }
-        - { model: glm-5.2, provider: sensenova }
-        - { model: inclusionai/ling-3.1-flash, provider: zenmux }
+        - { model: glm-5.3, provider: sensenova }
+        - { model: meta/muse-ember-1.1, provider: zenmux }
+        - { model: dots-studio/dots3-note-prev, provider: zenmux }
 
   # 比稿判断通道（TypeSafe System One）。这是本项目第一个付费依赖：
   # $42 / 1B input token、output 免费，一轮 Review 约 2.5 万 input ≈ $0.001。
@@ -120,7 +124,8 @@ ai:
         - { model: agnes-2.5-flash, provider: agnes }
         - { model: agnes-3.0-flash, provider: agnes }
         - { model: nvidia/nemotron-3-ultra-550b-a55b:free, provider: openrouter }
-        - { model: inclusionai/ling-3.1-flash, provider: zenmux }
+        - { model: meta/muse-ember-1.1, provider: zenmux }
+        - { model: dots-studio/dots3-note-prev, provider: zenmux }
         - { model: sensenova-6.8-flash-lite, provider: sensenova }
 
 # 高星项目去重配置（节省算力 + 给新兴项目留展位）
