@@ -48,13 +48,6 @@
     "stars": 116352,
     "occurrences": 5
   },
-  "QwenLM/qwen-code": {
-    "first_seen": "2026-11-10",
-    "archived_at": "2026-11-12",
-    "cooldown_until": "2026-12-12",
-    "stars": 29503,
-    "occurrences": 3
-  },
   "karpathy/autoresearch": {
     "first_seen": "2026-10-11",
     "archived_at": "2026-11-13",
@@ -313,5 +306,19 @@
     "cooldown_until": "2027-01-11",
     "stars": 60839,
     "occurrences": 3
+  },
+  "QwenLM/qwen-code": {
+    "first_seen": "2026-11-10",
+    "archived_at": "2026-12-13",
+    "cooldown_until": "2027-01-27",
+    "stars": 31348,
+    "occurrences": 5
+  },
+  "openai/openai-agents-python": {
+    "first_seen": "2026-11-07",
+    "archived_at": "2026-12-13",
+    "cooldown_until": "2027-01-27",
+    "stars": 31195,
+    "occurrences": 4
   }
 }
