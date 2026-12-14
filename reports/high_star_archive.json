@@ -320,5 +320,12 @@
     "cooldown_until": "2027-01-27",
     "stars": 31195,
     "occurrences": 4
+  },
+  "mksglu/context-mode": {
+    "first_seen": "2026-12-12",
+    "archived_at": "2026-12-14",
+    "cooldown_until": "2027-01-13",
+    "stars": 40073,
+    "occurrences": 3
   }
 }
