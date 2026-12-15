@@ -327,5 +327,12 @@
     "cooldown_until": "2027-01-13",
     "stars": 40073,
     "occurrences": 3
+  },
+  "google-labs-code/stitch-skills": {
+    "first_seen": "2026-11-30",
+    "archived_at": "2026-12-15",
+    "cooldown_until": "2027-01-14",
+    "stars": 18189,
+    "occurrences": 3
   }
 }
