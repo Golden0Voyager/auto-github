@@ -62,13 +62,6 @@
     "stars": 458315,
     "occurrences": 5
   },
-  "microsoft/playwright": {
-    "first_seen": "2026-11-13",
-    "archived_at": "2026-11-15",
-    "cooldown_until": "2026-12-15",
-    "stars": 100212,
-    "occurrences": 3
-  },
   "vllm-project/vllm": {
     "first_seen": "2026-10-11",
     "archived_at": "2026-11-15",
@@ -334,5 +327,26 @@
     "cooldown_until": "2027-01-14",
     "stars": 18189,
     "occurrences": 3
+  },
+  "microsoft/playwright": {
+    "first_seen": "2026-11-13",
+    "archived_at": "2026-12-16",
+    "cooldown_until": "2027-01-30",
+    "stars": 102641,
+    "occurrences": 4
+  },
+  "langbot-app/LangBot": {
+    "first_seen": "2026-12-14",
+    "archived_at": "2026-12-16",
+    "cooldown_until": "2027-01-15",
+    "stars": 25211,
+    "occurrences": 3
+  },
+  "heygen-com/hyperframes": {
+    "first_seen": "2026-10-15",
+    "archived_at": "2026-12-16",
+    "cooldown_until": "2027-01-30",
+    "stars": 107863,
+    "occurrences": 5
   }
 }
