@@ -348,5 +348,12 @@
     "cooldown_until": "2027-01-30",
     "stars": 107863,
     "occurrences": 5
+  },
+  "magnitudedev/magnitude": {
+    "first_seen": "2026-12-14",
+    "archived_at": "2026-12-17",
+    "cooldown_until": "2027-01-16",
+    "stars": 21402,
+    "occurrences": 3
   }
 }
