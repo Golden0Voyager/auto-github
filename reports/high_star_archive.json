@@ -1,25 +1,4 @@
 {
-  "deepseek-ai/FlashMLA": {
-    "first_seen": "2026-09-30",
-    "archived_at": "2026-11-04",
-    "cooldown_until": "2026-12-19",
-    "stars": 13251,
-    "occurrences": 5
-  },
-  "mattpocock/skills": {
-    "first_seen": "2026-10-01",
-    "archived_at": "2026-11-04",
-    "cooldown_until": "2026-12-19",
-    "stars": 311901,
-    "occurrences": 4
-  },
-  "NousResearch/hermes-agent": {
-    "first_seen": "2026-09-30",
-    "archived_at": "2026-11-04",
-    "cooldown_until": "2026-12-19",
-    "stars": 260344,
-    "occurrences": 5
-  },
   "modelcontextprotocol/servers": {
     "first_seen": "2026-10-01",
     "archived_at": "2026-11-05",
@@ -355,5 +334,26 @@
     "cooldown_until": "2027-01-17",
     "stars": 72865,
     "occurrences": 3
+  },
+  "deepseek-ai/FlashMLA": {
+    "first_seen": "2026-09-30",
+    "archived_at": "2026-12-20",
+    "cooldown_until": "2027-02-18",
+    "stars": 13379,
+    "occurrences": 7
+  },
+  "mattpocock/skills": {
+    "first_seen": "2026-10-01",
+    "archived_at": "2026-12-20",
+    "cooldown_until": "2027-02-18",
+    "stars": 353271,
+    "occurrences": 6
+  },
+  "NousResearch/hermes-agent": {
+    "first_seen": "2026-09-30",
+    "archived_at": "2026-12-20",
+    "cooldown_until": "2027-02-18",
+    "stars": 274667,
+    "occurrences": 7
   }
 }
