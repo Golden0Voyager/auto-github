@@ -1,11 +1,4 @@
 {
-  "huggingface/transformers": {
-    "first_seen": "2026-10-04",
-    "archived_at": "2026-11-07",
-    "cooldown_until": "2026-12-22",
-    "stars": 168615,
-    "occurrences": 5
-  },
   "openai/codex": {
     "first_seen": "2026-10-05",
     "archived_at": "2026-11-09",
@@ -82,20 +75,6 @@
     "cooldown_until": "2027-01-03",
     "stars": 13786,
     "occurrences": 4
-  },
-  "firecrawl/firecrawl": {
-    "first_seen": "2026-11-20",
-    "archived_at": "2026-11-22",
-    "cooldown_until": "2026-12-22",
-    "stars": 206477,
-    "occurrences": 3
-  },
-  "alibaba/open-code-review": {
-    "first_seen": "2026-11-14",
-    "archived_at": "2026-11-22",
-    "cooldown_until": "2026-12-22",
-    "stars": 55213,
-    "occurrences": 3
   },
   "HKUDS/CLI-Anything": {
     "first_seen": "2026-10-18",
@@ -355,5 +334,26 @@
     "cooldown_until": "2027-02-05",
     "stars": 326487,
     "occurrences": 4
+  },
+  "huggingface/transformers": {
+    "first_seen": "2026-10-04",
+    "archived_at": "2026-12-23",
+    "cooldown_until": "2027-02-21",
+    "stars": 170176,
+    "occurrences": 7
+  },
+  "alibaba/open-code-review": {
+    "first_seen": "2026-11-14",
+    "archived_at": "2026-12-23",
+    "cooldown_until": "2027-02-06",
+    "stars": 60140,
+    "occurrences": 4
+  },
+  "sickn33/agentic-awesome-skills": {
+    "first_seen": "2026-12-21",
+    "archived_at": "2026-12-23",
+    "cooldown_until": "2027-01-22",
+    "stars": 54395,
+    "occurrences": 3
   }
 }
